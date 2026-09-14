@@ -1,6 +1,6 @@
 # UO Wildlands Scripts — Wiki
 
-Documentation for the custom ServUO scripts in this repo. For installation, see the [README](../README.md).
+Documentation for the custom ServUO scripts in this repo.
 
 ## About this wiki
 
