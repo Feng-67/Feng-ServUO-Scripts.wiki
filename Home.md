@@ -4,7 +4,7 @@ Documentation for the custom ServUO scripts in this repo. For installation, see 
 
 ## Systems
 
-- [Townhouse System](Townhouse-System) — player-purchasable static buildings with regions, access lists, and lockdowns
+- [Townhouse-System](Townhouse-System) — player-purchasable static buildings with regions, access lists, and lockdowns
 
 ## About this wiki
 
