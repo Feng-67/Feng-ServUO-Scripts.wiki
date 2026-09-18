@@ -1,4 +1,4 @@
-# Custom Items
+# UO-Wildlands-Items
 
 ## Champion Monolith
 
