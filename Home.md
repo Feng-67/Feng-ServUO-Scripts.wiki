@@ -1,1 +1,1 @@
-Welcome to UO Wildlands Wiki!
+Welcome to the Wiki!
